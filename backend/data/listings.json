@@ -1,0 +1,220 @@
+[
+  {
+    "id": "l1",
+    "ownerId": "u1",
+    "title": "Luxury 2BHK – Banjara Hills",
+    "description": "Fully furnished premium apartment with modular kitchen, high-speed Wi-Fi, 24/7 security and power backup. Walking distance to major malls. Perfect for working professionals.",
+    "propertyType": "flat",
+    "rent": 25000,
+    "deposit": 75000,
+    "bedrooms": 2,
+    "bathrooms": 2,
+    "area": "Banjara Hills",
+    "city": "Hyderabad",
+    "pincode": "500034",
+    "amenities": [
+      "wifi",
+      "ac",
+      "parking",
+      "gym",
+      "power_backup",
+      "cctv"
+    ],
+    "photos": [
+      "https://images.unsplash.com/photo-1502672260266-1c1ef2d93688?w=700&q=80",
+      "https://images.unsplash.com/photo-1484154218962-a197022b5858?w=700&q=80"
+    ],
+    "availableFrom": "2024-02-01T00:00:00.000Z",
+    "isAvailable": true,
+    "createdAt": "2026-04-03T14:21:01.654Z"
+  },
+  {
+    "id": "l2",
+    "ownerId": "u2",
+    "title": "Modern 1BHK near Hitech City Metro",
+    "description": "Smart home with automated lighting, fully furnished with premium furniture. 2-minute walk to Metro. No brokerage, owner verified. Ideal for solo IT professionals.",
+    "propertyType": "flat",
+    "rent": 15000,
+    "deposit": 30000,
+    "bedrooms": 1,
+    "bathrooms": 1,
+    "area": "Hitech City",
+    "city": "Hyderabad",
+    "pincode": "500081",
+    "amenities": [
+      "wifi",
+      "ac",
+      "power_backup",
+      "washing_machine"
+    ],
+    "photos": [
+      "https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?w=700&q=80",
+      "https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?w=700&q=80"
+    ],
+    "availableFrom": "2024-01-15T00:00:00.000Z",
+    "isAvailable": true,
+    "createdAt": "2026-04-04T14:21:01.654Z"
+  },
+  {
+    "id": "l3",
+    "ownerId": "u2",
+    "title": "Premium PG for Women – Jubilee Hills",
+    "description": "Safe and secure PG exclusively for working women and students. Home-cooked meals, CCTV, biometric entry and laundry service included. Curfew 10 PM.",
+    "propertyType": "pg",
+    "rent": 9000,
+    "deposit": 18000,
+    "bedrooms": 1,
+    "bathrooms": 1,
+    "area": "Jubilee Hills",
+    "city": "Hyderabad",
+    "pincode": "500033",
+    "amenities": [
+      "wifi",
+      "meals",
+      "laundry",
+      "cctv",
+      "ac"
+    ],
+    "photos": [
+      "https://images.unsplash.com/photo-1555854877-bab0e564b8d5?w=700&q=80",
+      "https://images.unsplash.com/photo-1586023492125-27b2c045efd7?w=700&q=80"
+    ],
+    "availableFrom": "2024-01-20T00:00:00.000Z",
+    "isAvailable": true,
+    "createdAt": "2026-04-05T14:21:01.654Z"
+  },
+  {
+    "id": "l4",
+    "ownerId": "u7",
+    "title": "Spacious 3BHK Villa – Gachibowli",
+    "description": "Independent villa with terrace garden, servant quarters and 2-car parking. Minutes from DLF Cybercity and Raheja IT Park. Fully furnished, pet-friendly.",
+    "propertyType": "house",
+    "rent": 42000,
+    "deposit": 126000,
+    "bedrooms": 3,
+    "bathrooms": 3,
+    "area": "Gachibowli",
+    "city": "Hyderabad",
+    "pincode": "500032",
+    "amenities": [
+      "parking",
+      "garden",
+      "power_backup",
+      "cctv",
+      "ac",
+      "gym"
+    ],
+    "photos": [
+      "https://images.unsplash.com/photo-1568605114967-8130f3a36994?w=700&q=80",
+      "https://images.unsplash.com/photo-1583608205776-bfd35f0d9f83?w=700&q=80"
+    ],
+    "availableFrom": "2024-02-10T00:00:00.000Z",
+    "isAvailable": true,
+    "createdAt": "2026-04-06T14:21:01.654Z"
+  },
+  {
+    "id": "l5",
+    "ownerId": "u1",
+    "title": "Private Room in Shared Flat – Madhapur",
+    "description": "Furnished private room in a 3BHK shared with 2 IT professionals. Attached bathroom, AC, wardrobe included. Split utilities. Zero brokerage.",
+    "propertyType": "room",
+    "rent": 8000,
+    "deposit": 16000,
+    "bedrooms": 1,
+    "bathrooms": 1,
+    "area": "Madhapur",
+    "city": "Hyderabad",
+    "pincode": "500081",
+    "amenities": [
+      "wifi",
+      "ac",
+      "washing_machine"
+    ],
+    "photos": [
+      "https://images.unsplash.com/photo-1598928506311-c55ded91a20c?w=700&q=80"
+    ],
+    "availableFrom": "2024-01-25T00:00:00.000Z",
+    "isAvailable": true,
+    "createdAt": "2026-04-07T14:21:01.654Z"
+  },
+  {
+    "id": "l6",
+    "ownerId": "u7",
+    "title": "Co-living Space – Kondapur",
+    "description": "Premium co-living with community events, shared workspaces, chef-prepared meals and high-speed internet. All-inclusive pricing. Perfect for remote workers and students.",
+    "propertyType": "pg",
+    "rent": 12000,
+    "deposit": 24000,
+    "bedrooms": 1,
+    "bathrooms": 1,
+    "area": "Kondapur",
+    "city": "Hyderabad",
+    "pincode": "500084",
+    "amenities": [
+      "wifi",
+      "meals",
+      "gym",
+      "laundry",
+      "ac",
+      "power_backup"
+    ],
+    "photos": [
+      "https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?w=700&q=80"
+    ],
+    "availableFrom": "2024-02-05T00:00:00.000Z",
+    "isAvailable": true,
+    "createdAt": "2026-04-08T14:21:01.654Z"
+  },
+  {
+    "id": "1267d13b-515f-4c6a-a751-1c5a6f3c34de",
+    "ownerId": "47232bc5-a643-41d5-99f6-802307700dbd",
+    "title": "SVM arcade",
+    "description": "It is spacious house with all basic furniture already there.",
+    "propertyType": "house",
+    "rent": 13000,
+    "deposit": 20000,
+    "bedrooms": 4,
+    "bathrooms": 3,
+    "area": "Jubliee Hills",
+    "city": "Hyderabad",
+    "pincode": "",
+    "amenities": [
+      "wifi",
+      "ac",
+      "parking",
+      "gym",
+      "laundry",
+      "cctv",
+      "power_backup"
+    ],
+    "photos": [],
+    "availableFrom": "2026-04-01",
+    "isAvailable": true,
+    "createdAt": "2026-04-08T14:35:38.293Z"
+  },
+  {
+    "id": "66efd436-0265-4661-9b6c-cc214a71928c",
+    "ownerId": "47232bc5-a643-41d5-99f6-802307700dbd",
+    "title": "VP Nilayam",
+    "description": "It is  a indepedent house",
+    "propertyType": "house",
+    "rent": 10000,
+    "deposit": 15000,
+    "bedrooms": 3,
+    "bathrooms": 2,
+    "area": "Madhapur",
+    "city": "Hyderabad",
+    "pincode": "",
+    "amenities": [
+      "wifi",
+      "gym",
+      "laundry",
+      "cctv",
+      "garden"
+    ],
+    "photos": [],
+    "availableFrom": "2024-06-21",
+    "isAvailable": true,
+    "createdAt": "2026-04-15T16:28:52.198Z"
+  }
+]

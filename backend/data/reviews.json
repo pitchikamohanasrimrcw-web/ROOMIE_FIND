@@ -1,0 +1,38 @@
+[
+  {
+    "id": "rv1",
+    "reviewerId": "u3",
+    "targetId": "l2",
+    "targetType": "listing",
+    "rating": 5,
+    "comment": "Amazing location, very responsive owner. Highly recommend!",
+    "createdAt": "2026-04-08T14:21:01.656Z"
+  },
+  {
+    "id": "rv2",
+    "reviewerId": "u4",
+    "targetId": "l3",
+    "targetType": "listing",
+    "rating": 4,
+    "comment": "Very safe and clean. Meals are great, warden is helpful.",
+    "createdAt": "2026-04-08T14:21:01.656Z"
+  },
+  {
+    "id": "rv3",
+    "reviewerId": "u5",
+    "targetId": "l1",
+    "targetType": "listing",
+    "rating": 5,
+    "comment": "Premium quality at a fair price. Love the gym and parking.",
+    "createdAt": "2026-04-08T14:21:01.656Z"
+  },
+  {
+    "id": "rv4",
+    "reviewerId": "u6",
+    "targetId": "l4",
+    "targetType": "listing",
+    "rating": 5,
+    "comment": "Spacious villa, great for families. Owner is very professional.",
+    "createdAt": "2026-04-08T14:21:01.656Z"
+  }
+]

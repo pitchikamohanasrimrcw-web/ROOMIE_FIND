@@ -1,0 +1,55 @@
+[
+  {
+    "id": "c1de0208-c0e3-4e10-9c50-91dc25ccdb52",
+    "roomId": "47232bc5-a643-41d5-99f6-802307700dbd_47232bc5-a643-41d5-99f6-802307700dbd",
+    "senderId": "47232bc5-a643-41d5-99f6-802307700dbd",
+    "content": "HI ,I'm interested to stay here...May I know exact rent details?",
+    "timestamp": "2026-04-08T14:36:20.045Z",
+    "isRead": false
+  },
+  {
+    "id": "7ece42b9-3514-49b1-baa0-cd1d71d6decf",
+    "roomId": "47232bc5-a643-41d5-99f6-802307700dbd_u4",
+    "senderId": "u4",
+    "receiverId": "47232bc5-a643-41d5-99f6-802307700dbd",
+    "content": "Hello...!!I'm interested to stay in your house,is the rent same ?",
+    "timestamp": "2026-04-09T05:55:20.676Z",
+    "isRead": true
+  },
+  {
+    "id": "d31a2b03-b265-457d-aff4-3d85323abc26",
+    "roomId": "47232bc5-a643-41d5-99f6-802307700dbd_u4",
+    "senderId": "47232bc5-a643-41d5-99f6-802307700dbd",
+    "receiverId": "u4",
+    "content": "yes..we will contact with you further",
+    "timestamp": "2026-04-09T06:24:33.098Z",
+    "isRead": true
+  },
+  {
+    "id": "aba61e36-4cc2-4de1-8e63-ad40d41b16c9",
+    "roomId": "47232bc5-a643-41d5-99f6-802307700dbd_u3",
+    "senderId": "u3",
+    "receiverId": "47232bc5-a643-41d5-99f6-802307700dbd",
+    "content": "Hello..!! I'm interested to stay in your house.Is the rent fixed?",
+    "timestamp": "2026-04-15T16:30:42.366Z",
+    "isRead": true
+  },
+  {
+    "id": "f295ab46-722f-4846-a787-44feb1d33d6b",
+    "roomId": "47232bc5-a643-41d5-99f6-802307700dbd_u3",
+    "senderId": "u3",
+    "receiverId": "47232bc5-a643-41d5-99f6-802307700dbd",
+    "content": "Hello..!!I'm interested to stay in your house,Is the rent fixed?",
+    "timestamp": "2026-04-15T16:31:24.676Z",
+    "isRead": true
+  },
+  {
+    "id": "be778321-5031-4cd0-a24c-05599c4e135b",
+    "roomId": "47232bc5-a643-41d5-99f6-802307700dbd_u3",
+    "senderId": "47232bc5-a643-41d5-99f6-802307700dbd",
+    "receiverId": "u3",
+    "content": "Yes,the rent is fixed because it is reasonable and I hope who will love once you visit that",
+    "timestamp": "2026-04-15T16:32:52.769Z",
+    "isRead": false
+  }
+]
